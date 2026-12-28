@@ -1,0 +1,269 @@
+{
+  "output": "data",
+  "delay_seconds": 2.5,
+  "direct": true,
+  "budget_gb": 100,
+  "reserve_free_gb": 20,
+  "download_batch": 80,
+  "page_batch": 2,
+  "max_network_recoveries": 5,
+  "network_recovery_seconds": 60,
+  "seed_database": "../parovoz_parser/dataset/photos.sqlite",
+  "seed_images_root": "../parovoz_parser/dataset",
+  "gallery_total_observed": 505235,
+  "sources": [
+    {
+      "id": -1,
+      "name": "Новые фотографии",
+      "url": "https://parovoz.com/newgallery/index.php?CATEG=-1&SHOW_ALL=1"
+    },
+    {
+      "id": 1,
+      "name": "Автодрезины, автомотрисы, мотовозы",
+      "url": "https://parovoz.com/newgallery/index.php?CATEG=1&SHOW_ALL=1"
+    },
+    {
+      "id": 2,
+      "name": "Бронепоезда",
+      "url": "https://parovoz.com/newgallery/index.php?CATEG=2&SHOW_ALL=1"
+    },
+    {
+      "id": 25,
+      "name": "Водокачки и колонки",
+      "url": "https://parovoz.com/newgallery/index.php?CATEG=25&SHOW_ALL=1"
+    },
+    {
+      "id": 39,
+      "name": "Вспомогательные механизмы, станки и оснастка",
+      "url": "https://parovoz.com/newgallery/index.php?CATEG=39&SHOW_ALL=1"
+    },
+    {
+      "id": 38,
+      "name": "Газотурбовозы",
+      "url": "https://parovoz.com/newgallery/index.php?CATEG=38&SHOW_ALL=1"
+    },
+    {
+      "id": 3,
+      "name": "Грузовые вагоны и поезда",
+      "url": "https://parovoz.com/newgallery/index.php?CATEG=3&SHOW_ALL=1"
+    },
+    {
+      "id": 5,
+      "name": "Депо и заводы",
+      "url": "https://parovoz.com/newgallery/index.php?CATEG=5&SHOW_ALL=1"
+    },
+    {
+      "id": 6,
+      "name": "Дизель-поезда",
+      "url": "https://parovoz.com/newgallery/index.php?CATEG=6&SHOW_ALL=1"
+    },
+    {
+      "id": 7,
+      "name": "Дрезины и путевые машины",
+      "url": "https://parovoz.com/newgallery/index.php?CATEG=7&SHOW_ALL=1"
+    },
+    {
+      "id": 8,
+      "name": "Железнодорожные паромы",
+      "url": "https://parovoz.com/newgallery/index.php?CATEG=8&SHOW_ALL=1"
+    },
+    {
+      "id": 42,
+      "name": "Заброшенные депо",
+      "url": "https://parovoz.com/newgallery/index.php?CATEG=42&SHOW_ALL=1"
+    },
+    {
+      "id": 40,
+      "name": "Заброшенные линии",
+      "url": "https://parovoz.com/newgallery/index.php?CATEG=40&SHOW_ALL=1"
+    },
+    {
+      "id": 45,
+      "name": "Заброшенные локомотивы и вагоны",
+      "url": "https://parovoz.com/newgallery/index.php?CATEG=45&SHOW_ALL=1"
+    },
+    {
+      "id": 44,
+      "name": "Заброшенные станции и вокзалы",
+      "url": "https://parovoz.com/newgallery/index.php?CATEG=44&SHOW_ALL=1"
+    },
+    {
+      "id": 4,
+      "name": "Здания вокзалов и служебных помещений",
+      "url": "https://parovoz.com/newgallery/index.php?CATEG=4&SHOW_ALL=1"
+    },
+    {
+      "id": 37,
+      "name": "Интерьеры локомотивов",
+      "url": "https://parovoz.com/newgallery/index.php?CATEG=37&SHOW_ALL=1"
+    },
+    {
+      "id": 22,
+      "name": "Карикатуры",
+      "url": "https://parovoz.com/newgallery/index.php?CATEG=22&SHOW_ALL=1"
+    },
+    {
+      "id": 24,
+      "name": "Катастрофы и аварии",
+      "url": "https://parovoz.com/newgallery/index.php?CATEG=24&SHOW_ALL=1"
+    },
+    {
+      "id": 26,
+      "name": "Крупным планом",
+      "url": "https://parovoz.com/newgallery/index.php?CATEG=26&SHOW_ALL=1"
+    },
+    {
+      "id": 28,
+      "name": "Люди",
+      "url": "https://parovoz.com/newgallery/index.php?CATEG=28&SHOW_ALL=1"
+    },
+    {
+      "id": 9,
+      "name": "Магистральные тепловозы",
+      "url": "https://parovoz.com/newgallery/index.php?CATEG=9&SHOW_ALL=1"
+    },
+    {
+      "id": 10,
+      "name": "Маневровые тепловозы",
+      "url": "https://parovoz.com/newgallery/index.php?CATEG=10&SHOW_ALL=1"
+    },
+    {
+      "id": 12,
+      "name": "Мосты и туннели",
+      "url": "https://parovoz.com/newgallery/index.php?CATEG=12&SHOW_ALL=1"
+    },
+    {
+      "id": 13,
+      "name": "Паровозы",
+      "url": "https://parovoz.com/newgallery/index.php?CATEG=13&SHOW_ALL=1"
+    },
+    {
+      "id": 14,
+      "name": "Пассажирские вагоны и поезда",
+      "url": "https://parovoz.com/newgallery/index.php?CATEG=14&SHOW_ALL=1"
+    },
+    {
+      "id": 15,
+      "name": "Подъездные пути и перегоны",
+      "url": "https://parovoz.com/newgallery/index.php?CATEG=15&SHOW_ALL=1"
+    },
+    {
+      "id": 34,
+      "name": "Пожарные и ремонтные поезда",
+      "url": "https://parovoz.com/newgallery/index.php?CATEG=34&SHOW_ALL=1"
+    },
+    {
+      "id": 21,
+      "name": "Прочее",
+      "url": "https://parovoz.com/newgallery/index.php?CATEG=21&SHOW_ALL=1"
+    },
+    {
+      "id": 36,
+      "name": "Путевые машины",
+      "url": "https://parovoz.com/newgallery/index.php?CATEG=36&SHOW_ALL=1"
+    },
+    {
+      "id": 16,
+      "name": "Пути и платформы станций и о.п.",
+      "url": "https://parovoz.com/newgallery/index.php?CATEG=16&SHOW_ALL=1"
+    },
+    {
+      "id": 30,
+      "name": "Разобранные линии",
+      "url": "https://parovoz.com/newgallery/index.php?CATEG=30&SHOW_ALL=1"
+    },
+    {
+      "id": 43,
+      "name": "Разобранные мосты и тоннели",
+      "url": "https://parovoz.com/newgallery/index.php?CATEG=43&SHOW_ALL=1"
+    },
+    {
+      "id": 31,
+      "name": "Редкости",
+      "url": "https://parovoz.com/newgallery/index.php?CATEG=31&SHOW_ALL=1"
+    },
+    {
+      "id": 35,
+      "name": "Рельсовые автобусы",
+      "url": "https://parovoz.com/newgallery/index.php?CATEG=35&SHOW_ALL=1"
+    },
+    {
+      "id": 27,
+      "name": "СЦБ, связь и электроснабжение",
+      "url": "https://parovoz.com/newgallery/index.php?CATEG=27&SHOW_ALL=1"
+    },
+    {
+      "id": 29,
+      "name": "Техника на платформах",
+      "url": "https://parovoz.com/newgallery/index.php?CATEG=29&SHOW_ALL=1"
+    },
+    {
+      "id": 23,
+      "name": "Тяговые агрегаты",
+      "url": "https://parovoz.com/newgallery/index.php?CATEG=23&SHOW_ALL=1"
+    },
+    {
+      "id": 18,
+      "name": "Художественные фотографии",
+      "url": "https://parovoz.com/newgallery/index.php?CATEG=18&SHOW_ALL=1"
+    },
+    {
+      "id": 19,
+      "name": "Электровозы",
+      "url": "https://parovoz.com/newgallery/index.php?CATEG=19&SHOW_ALL=1"
+    },
+    {
+      "id": 20,
+      "name": "Электропоезда",
+      "url": "https://parovoz.com/newgallery/index.php?CATEG=20&SHOW_ALL=1"
+    }
+  ],
+  "robots_refresh_hours": 12,
+  "collection_policy": "modern_series_since_1990",
+  "allowed_series": [
+    "РА1",
+    "РА2",
+    "РА3",
+    "ДТ1",
+    "ЭД2Т",
+    "ЭД4М",
+    "ЭД4МК",
+    "ЭД9Т",
+    "ЭД9М",
+    "ЭД9Э",
+    "ЭТ2",
+    "ЭТ2М",
+    "ЭП2Д",
+    "ЭП3Д",
+    "ЭП2ДМ",
+    "ЭГ2ТВ",
+    "ЭГЭ2ТВ",
+    "ЭС1",
+    "ЭС1П",
+    "ЭС2Г",
+    "ЭС104",
+    "ЭВС1",
+    "ЭП1",
+    "ЭП1М",
+    "ЭП2К",
+    "ЭП20",
+    "2ЭС4К",
+    "2ЭС5К",
+    "3ЭС5К",
+    "2ЭС6",
+    "2ЭС10",
+    "2ТЭ25КМ",
+    "ТЭП70БС",
+    "ТЭМ18ДМ"
+  ],
+  "active_source_ids": [
+    -1,
+    6,
+    9,
+    10,
+    19,
+    20,
+    35
+  ],
+  "target_per_series": 200
+}

@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-27T19:19:23.918176+00:00",
+  "snapshot": {
+    "model": {
+      "cab.py": "0acf080461801da5363e3a3ea6f56356f087aed830f6e74d38078265f5c830e3",
+      "segment.py": "338eb37d412cbf60201edd8da683ec4369c7ded334ba98c0d0bf42c103706084",
+      "focus_engine.py": "06f0f863277a04a4602084c9dc032b50c4cc6dc1998fb0688f786478bcd77403",
+      "assets/labels.json": "68b05a54862931444677ba955a9f234272b736f7e34a86e1230786228851d494",
+      "assets/chosen.json": "92e71807779502c78bfb60286b121c3e0ed5f73d7fba37ca868f34459fda9c0e",
+      "assets/cab.onnx": "1de25762fd577dfa11ff681a56e526b340d4a35c0b18d5790bfa40fd73a8cad1",
+      "assets/experts.onnx": "34d6958095bc59e2484f2be825ffe436c76c7949c7dbd06276651c0408d2b307",
+      "assets/landscape.onnx": "5531c12c3ecead2ce64304904e9d27511a49b4bc41f605a96b152f5e911027df"
+    },
+    "base": "4cb0019ece8bc9947a41c71191a5f9bd69188f2adc4a1b97a01dcf755b021b81",
+    "reference": "b70efa63956cb701420084759ffde0c15efc8d238dee605e491c34436ee506ed"
+  },
+  "N": 500,
+  "seed": 50027,
+  "rule": "Focus Engine.predict RGB, 0.5 body + 0.5 cab, all 24 outputs, argmax, no OCR or retries. Include all detection failures.",
+  "selection": "New photos and new series + fleet number vs all 7000. One per unit. Unique ID, URL, SHA256, decoded pixels. pHash distance >8 including horizontally reflected query. Commons verified supplements first, then eligible Parovoz in seeded round robin. No predictions for screening.",
+  "manual": "Exclude interior/detail, unassembled shells, ambiguous main subject, conflicting ID. Preserve weather, night, side views, distant and small trains, unusual paint, partial occlusions.",
+  "primary": "Top-1 / 500. Wilson 95%. Secondary top-3, macro F1 over supported groups, per-class results, author bootstrap and descriptors. Previous test standardized by new class mix is descriptive only."
+}

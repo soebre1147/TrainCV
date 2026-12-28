@@ -1,0 +1,278 @@
+% !TeX program = xelatex
+\RequirePackage{fix-cm}
+\documentclass[12pt,a4paper]{report}
+
+% ================================================================
+% Шаблон курсовой работы РУТ (МИИТ), 2026
+% Overleaf: https://www.overleaf.com/project
+% Загрузите ZIP целиком, выберите Compiler → XeLaTeX и Main document → main.tex.
+% BibTeX запускается автоматически. Локально: latexmk -xelatex main.tex.
+% Перед началом работы измените реквизиты титульного листа ниже.
+% ================================================================
+
+% ---------- Реквизиты титульного листа ----------
+\newcommand{\CourseworkTopic}{Распознавание серий российского железнодорожного подвижного состава по фотографиям методами компьютерного зрения}
+\newcommand{\StudentFullName}{Красовский Борис Дмитриевич}
+\newcommand{\StudentGroup}{ШЦТ-311}
+\newcommand{\SupervisorFullName}{\rule{7cm}{0.4pt}}
+\newcommand{\SupervisorPosition}{}
+\newcommand{\WorkYear}{2026}
+
+% ---------- Язык, кодировка и шрифты ----------
+\usepackage{iftex}
+\RequireXeTeX
+\usepackage{fontspec}
+\usepackage[english]{babel}
+\babelprovide[import,main]{russian}
+% На Overleaf доступен Times New Roman. Локальная замена совместима по метрикам.
+\IfFontExistsTF{Times New Roman}{%
+  \setmainfont{Times New Roman}[Ligatures=TeX]%
+}{%
+  \setmainfont{Liberation Serif}[Ligatures=TeX]%
+}
+\AtBeginDocument{\typeout{Coursework main font: \fontname\font}}
+\IfFontExistsTF{Liberation Mono}{\setmonofont{Liberation Mono}}{\setmonofont{Consolas}}
+
+% ---------- Математика ----------
+\usepackage{amsmath,amsthm,amssymb}
+
+% ---------- Страница и абзацы ----------
+\usepackage[left=30mm,right=15mm,top=20mm,bottom=20mm,footskip=10mm]{geometry}
+\usepackage{fontsize}
+\changefontsize[16.8pt]{14pt}
+\renewcommand{\footnotesize}{\fontsize{12}{14.4pt}\selectfont}
+\usepackage{indentfirst}
+\usepackage{setspace}
+\usepackage{needspace}
+\usepackage{fancyhdr}
+\setlength{\parindent}{12.5mm}
+\setlength{\parskip}{0pt}
+\tolerance=1400
+\setlength{\emergencystretch}{2.5em}
+\raggedbottom
+\clubpenalty=10000
+\widowpenalty=10000
+\fancypagestyle{plain}{%
+  \fancyhf{}%
+  \fancyfootoffset[L]{15mm}%
+  \fancyfoot[C]{\normalfont\small\thepage}%
+  \renewcommand{\headrulewidth}{0pt}%
+  \renewcommand{\footrulewidth}{0pt}%
+}
+\pagestyle{plain}
+
+% ---------- Таблицы, рисунки и подписи ----------
+\usepackage{array,tabularx,multirow,makecell}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{caption}
+\DeclareCaptionLabelSeparator{gostdash}{\space\textemdash\space}
+\DeclareCaptionFont{coursecaption}{\setstretch{1}\hyphenpenalty=10000\exhyphenpenalty=10000\relax}
+\captionsetup{font={normalfont,small,coursecaption},labelfont=normalfont,labelsep=gostdash,skip=6pt}
+\captionsetup[figure]{name=Рисунок,justification=centering,position=bottom}
+\captionsetup[table]{name=Таблица,justification=raggedright,singlelinecheck=false,position=top}
+\captionsetup[lstlisting]{justification=raggedright,singlelinecheck=false,position=top}
+\renewcommand{\thefigure}{\arabic{figure}}
+\renewcommand{\thetable}{\arabic{table}}
+
+% ---------- Списки ----------
+\usepackage{enumitem}
+\setlist{itemsep=0pt,topsep=4pt,parsep=0pt}
+\setlist[itemize,1]{leftmargin=*,labelindent=12.5mm,label=\textemdash}
+\setlist[enumerate,1]{leftmargin=*,labelindent=12.5mm,label=\arabic*),ref=\arabic*}
+\setlist[description]{font=\normalfont}
+
+% ---------- Цвета и листинги программного кода ----------
+% Для экранной версии замените следующую команду на \CourseworkColortrue.
+% В версии для нормоконтроля весь набранный текст чёрный и ссылки активны.
+\newif\ifCourseworkColor
+\CourseworkColorfalse
+\usepackage{xcolor}
+\newcommand{\CourseTextColor}[2]{%
+  \ifCourseworkColor\definecolor{#1}{HTML}{#2}\else\colorlet{#1}{black}\fi}
+\CourseTextColor{codekeyword}{572790}
+\CourseTextColor{codecomment}{286140}
+\CourseTextColor{codestring}{98401D}
+\CourseTextColor{codenumber}{555B66}
+\CourseTextColor{linkcolor}{174A91}
+\CourseTextColor{citecolor}{186049}
+\CourseTextColor{urlcolor}{633780}
+\ifCourseworkColor
+  \definecolor{codeframe}{HTML}{BBC2CC}
+  \definecolor{codebackground}{HTML}{F5F7FA}
+\else
+  \colorlet{codeframe}{black}
+  \colorlet{codebackground}{white}
+\fi
+\usepackage{listings}
+\renewcommand{\lstlistingname}{Листинг}
+\lstset{
+  basicstyle=\fontsize{12}{14.4pt}\selectfont\ttfamily,
+  keywordstyle=\color{codekeyword}\bfseries,
+  commentstyle=\color{codecomment}\itshape,
+  stringstyle=\color{codestring}\itshape,
+  numbers=left,
+  numberstyle=\footnotesize\color{codenumber},
+  stepnumber=1,
+  numbersep=8pt,
+  xleftmargin=1.7em,
+  xrightmargin=0.25em,
+  frame=single,
+  rulecolor=\color{codeframe},
+  backgroundcolor=\color{codebackground},
+  breaklines=true,
+  keepspaces=true,
+  showstringspaces=false,
+  captionpos=t
+}
+
+% ---------- Заголовки и содержание ----------
+\usepackage{titlesec}
+\usepackage{tocloft}
+\setcounter{tocdepth}{3}
+\setcounter{secnumdepth}{3}
+\renewcommand{\thesection}{\arabic{section}}
+
+\newcommand{\CourseHeadingStyle}{\normalfont\normalsize\bfseries
+  \hyphenpenalty=10000\exhyphenpenalty=10000\relax}
+\titleformat{\chapter}{\CourseHeadingStyle\filcenter}{\thechapter}{1em}{}
+\titlespacing{\chapter}{0pt}{0pt}{1em}
+\titleformat{\section}{\CourseHeadingStyle}{\hspace*{12.5mm}\thesection}{0.75em}{}
+\titleformat{name=\section,numberless}{\CourseHeadingStyle\filcenter}{}{0pt}{}
+\titleformat{\subsection}{\CourseHeadingStyle}{\hspace*{12.5mm}\thesubsection}{0.75em}{}
+\titleformat{\subsubsection}{\CourseHeadingStyle}{\hspace*{12.5mm}\thesubsubsection}{0.75em}{}
+\setlength{\cftsecindent}{0pt}
+\setlength{\cftsubsecindent}{1em}
+\setlength{\cftsubsubsecindent}{2em}
+\setlength{\cftsecnumwidth}{1.7em}
+\setlength{\cftsubsecnumwidth}{2.35em}
+\setlength{\cftsubsubsecnumwidth}{3.2em}
+\renewcommand{\cfttoctitlefont}{\hfill\CourseHeadingStyle}
+\renewcommand{\cftaftertoctitle}{\hfill\mbox{}}
+\setlength{\cftbeforetoctitleskip}{0pt}
+\setlength{\cftaftertoctitleskip}{1em}
+
+% ---------- Библиография и ссылки ----------
+% Стиль основан на gostd.bst из пакета bibstyles-ru (CTAN, версия 2026/09/06).
+% Он формирует подробные описания по ГОСТ Р 7.0.100-2018.
+\bibliographystyle{gost-r-7.0.100-2018}
+\usepackage{cite}
+\usepackage{etoolbox}
+\usepackage{xurl}
+\usepackage{hyperref}
+\urlstyle{same}
+\hypersetup{
+  pdfstartview=FitH,
+  colorlinks=true,
+  linktoc=all,
+  allcolors=linkcolor,
+  citecolor=citecolor,
+  urlcolor=urlcolor
+}
+% Номер источника в списке: «1.» вместо «[1]»
+\makeatletter
+\renewcommand{\@biblabel}[1]{#1.}
+\patchcmd{\thebibliography}{\chapter*{\bibname}}%
+  {\chapter*{\bibname}\addcontentsline{toc}{section}{\bibname}}{}%
+  {\PackageError{coursework}{Cannot link bibliography heading}{Check the report class.}}
+\renewcommand{\@openbib@code}{\advance\leftmargin\parindent}
+\AtBeginEnvironment{thebibliography}{\raggedright}
+\renewcommand{\@makefntext}[1]{%
+  \noindent\hspace*{12.5mm}\@makefnmark\enspace#1}
+\newcounter{courseappendix}
+\newcommand{\CourseAppendixCounter}[1]{%
+  \setcounter{#1}{0}%
+  \expandafter\def\csname the#1\endcsname{\CourseAppendixLetter.\arabic{#1}}%
+  \expandafter\def\csname theH#1\endcsname{appendix.\arabic{courseappendix}.\arabic{#1}}%
+}
+\newcommand{\CourseAppendix}[3]{%
+  \clearpage\phantomsection
+  \stepcounter{courseappendix}\def\CourseAppendixLetter{#1}%
+  \forcsvlist{\CourseAppendixCounter}{figure,table,equation,lstlisting}%
+  \section*{ПРИЛОЖЕНИЕ #1}%
+  \begingroup
+    \def\@currentlabel{#1}\def\@currentlabelname{#2}\label{#3}%
+  \endgroup
+  \addcontentsline{toc}{section}{Приложение #1 (справочное). #2}%
+  \begin{center}
+    (справочное)\par\smallskip
+    {\CourseHeadingStyle\MakeUppercase{#2}\par}%
+  \end{center}%
+}
+\makeatother
+
+\hypersetup{pdftitle={\CourseworkTopic},pdfauthor={\StudentFullName},pdfsubject={Компьютерное зрение}}
+\newcommand{\tbl}{\small\setstretch{1.05}\renewcommand{\arraystretch}{1.2}\setlength{\tabcolsep}{5pt}}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcommand{\nextsec}[1]{\clearpage\section{#1}}
+\begin{document}
+% 16,8 пт × 1,25 = 21 пт между базовыми линиями при основном кегле 14 пт.
+\setstretch{1.25}
+\setlength{\abovedisplayskip}{21pt}
+\setlength{\belowdisplayskip}{21pt}
+\setlength{\abovedisplayshortskip}{21pt}
+\setlength{\belowdisplayshortskip}{21pt}
+\renewcommand{\cftchapdotsep}{\cftdotsep}
+\renewcommand{\contentsname}{СОДЕРЖАНИЕ}
+
+% ================================================================
+% ТИТУЛЬНЫЙ ЛИСТ — встроен в основной документ, отдельный PDF не нужен
+% Заполните тему, полное имя, группу, сведения о руководителе и год.
+% Если для дисциплины утверждена своя форма титула, перенесите её реквизиты сюда.
+% ================================================================
+\begin{titlepage}
+  \thispagestyle{empty}
+  \begin{singlespace}
+  \centering
+  {\bfseries МИНИСТЕРСТВО ТРАНСПОРТА РОССИЙСКОЙ ФЕДЕРАЦИИ\par}
+  \vspace{1em}
+  {\bfseries ФЕДЕРАЛЬНОЕ ГОСУДАРСТВЕННОЕ АВТОНОМНОЕ ОБРАЗОВАТЕЛЬНОЕ УЧРЕЖДЕНИЕ ВЫСШЕГО ОБРАЗОВАНИЯ\par
+  «РОССИЙСКИЙ УНИВЕРСИТЕТ ТРАНСПОРТА»\par}
+  РУТ (МИИТ)\par
+  \vspace{1em}
+  {\fontsize{12}{16pt}\selectfont Высшая инженерная школа\par}
+
+  \vfill
+  {\fontsize{16}{20pt}\selectfont\bfseries КУРСОВАЯ РАБОТА\par}
+  \vspace{0.5em}
+  {по дисциплине «Компьютерное зрение»\par}
+  \vspace{1em}
+  {\bfseries НА ТЕМУ\par}
+  \vspace{0.5em}
+  {\bfseries \CourseworkTopic\par}
+  \vfill
+
+  \begin{flushright}
+    \begin{minipage}{0.58\textwidth}
+      \raggedleft
+      Выполнил студент группы \StudentGroup\par
+      \StudentFullName\par
+      \vspace{1.5em}
+      Руководитель\par
+      \SupervisorPosition\par
+      \SupervisorFullName\par
+    \end{minipage}
+  \end{flushright}
+
+  \vfill
+  {Москва \WorkYear\par}
+  \end{singlespace}
+\end{titlepage}
+
+% ================================================================
+% АННОТАЦИЯ
+% ================================================================
+\setcounter{page}{2}
+\phantomsection
+\input{intro}
+\input{task}
+\input{data}
+\input{method}
+\input{experiments}
+\input{analysis}
+\input{conclusion}
+\clearpage
+\renewcommand{\bibname}{СПИСОК ИСПОЛЬЗОВАННЫХ ИСТОЧНИКОВ}
+\bibliography{references}
+\input{appendices}
+\end{document}

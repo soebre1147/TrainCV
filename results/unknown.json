@@ -1,0 +1,24 @@
+{
+  "n": 100,
+  "decisions": {
+    "accept": {
+      "n": 36,
+      "correct": null
+    },
+    "review": {
+      "n": 27,
+      "correct": null
+    },
+    "unknown": {
+      "n": 35,
+      "correct": null
+    },
+    "no_detection": {
+      "n": 2,
+      "correct": null
+    }
+  },
+  "tiles": 0,
+  "ocr": 0,
+  "median_ms": 182.495
+}

@@ -1,0 +1,10 @@
+{
+  "t-SNE": {
+    "trustworthiness": 0.9419438402994537,
+    "silhouette": 0.16210949420928955
+  },
+  "UMAP": {
+    "trustworthiness": 0.9288981507602115,
+    "silhouette": 0.2294645458459854
+  }
+}

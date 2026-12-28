@@ -1,0 +1,78 @@
+{
+  "output": "dataset",
+  "direct": true,
+  "direction": "backward",
+  "delay_seconds": 2.5,
+  "budget_gb": 10,
+  "max_downloads_per_run": 1000,
+  "max_pages_per_run": 140,
+  "batch_pages": 7,
+  "target_per_series": 200,
+  "max_per_vehicle": 5,
+  "min_side": 300,
+  "region_prefixes": [
+    "RU"
+  ],
+  "series": [
+    "РА1",
+    "РА2",
+    "РА3",
+    "ДТ1",
+    "ЭД2Т",
+    "ЭД4М",
+    "ЭД4МК",
+    "ЭД9Т",
+    "ЭД9М",
+    "ЭД9Э",
+    "ЭТ2",
+    "ЭТ2М",
+    "ЭП2Д",
+    "ЭП3Д",
+    "ЭП2ДМ",
+    "ЭГ2ТВ",
+    "ЭГЭ2ТВ",
+    "ЭС1",
+    "ЭС1П",
+    "ЭС2Г",
+    "ЭС104",
+    "ЭВС1",
+    "ЭП1",
+    "ЭП1М",
+    "ЭП2К",
+    "ЭП20",
+    "2ЭС4К",
+    "2ЭС5К",
+    "3ЭС5К",
+    "2ЭС6",
+    "2ЭС10",
+    "2ТЭ25КМ",
+    "ТЭП70БС",
+    "ТЭМ18ДМ"
+  ],
+  "sources": [
+    {
+      "name": "Электропоезда",
+      "url": "https://parovoz.com/newgallery/index.php?CATEG=20"
+    },
+    {
+      "name": "Электровозы",
+      "url": "https://parovoz.com/newgallery/index.php?CATEG=19"
+    },
+    {
+      "name": "Магистральные тепловозы",
+      "url": "https://parovoz.com/newgallery/index.php?CATEG=9"
+    },
+    {
+      "name": "Маневровые тепловозы",
+      "url": "https://parovoz.com/newgallery/index.php?CATEG=10"
+    },
+    {
+      "name": "Дизель-поезда",
+      "url": "https://parovoz.com/newgallery/index.php?CATEG=6"
+    },
+    {
+      "name": "Рельсовые автобусы",
+      "url": "https://parovoz.com/newgallery/index.php?CATEG=35"
+    }
+  ]
+}

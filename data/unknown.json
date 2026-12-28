@@ -1,0 +1,1002 @@
+[
+  {
+    "photo_id": 554258,
+    "series": "ТЭ3",
+    "vehicle": "ТЭ3-5567",
+    "author": "andreev",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=554258",
+    "image_url": "https://parovoz.com/gallery/RU78/20160408_554258.jpg",
+    "path": "images/ТЭ3/554258.jpg",
+    "sha256": "660fdc2247a6f8d170f166a16d0715c8ba310ee3394c62f76990f11ebda5ad5c"
+  },
+  {
+    "photo_id": 474840,
+    "series": "ТЭ3",
+    "vehicle": "ТЭ3-003",
+    "author": "Егор Казаков",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=474840",
+    "image_url": "https://parovoz.com/gallery/RU56/20140618_474840.jpg",
+    "path": "images/ТЭ3/474840.jpg",
+    "sha256": "2a164b4870f202ec6d8698f431ef6af1ef26b82bb3180b2c2db28b99b3820b12"
+  },
+  {
+    "photo_id": 2744,
+    "series": "ТЭ3",
+    "vehicle": "ТЭ3-0100",
+    "author": "Андреев Иван",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=2744",
+    "image_url": "https://parovoz.com/gallery/RU78/te3-100.jpg",
+    "path": "images/ТЭ3/2744.jpg",
+    "sha256": "994f194c417fb833e619132d6e2084cd8ce32629fd47dc39767a1f05ac381891"
+  },
+  {
+    "photo_id": 410226,
+    "series": "ТЭ3",
+    "vehicle": "ТЭ3-5151",
+    "author": "Егор Казаков",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=410226",
+    "image_url": "https://parovoz.com/gallery/RU74/20130314_410226.jpg",
+    "path": "images/ТЭ3/410226.jpg",
+    "sha256": "35f05231e88cadbd52fa5c1946b46853e71c8d3724f0a6b0eff58724a340bafe"
+  },
+  {
+    "photo_id": 594758,
+    "series": "ТЭ3",
+    "vehicle": "ТЭ3-586",
+    "author": "Егор Казаков",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=594758",
+    "image_url": "https://parovoz.com/gallery/RU74/20170628_594758.jpg",
+    "path": "images/ТЭ3/594758.jpg",
+    "sha256": "1595b0f795b5703c05a6c5596821dbf7b144f9f8c2a7d14f063861d30871fd35"
+  },
+  {
+    "photo_id": 145,
+    "series": "ТЭ3",
+    "vehicle": "ТЭ3-4425",
+    "author": "Архив \"Паровоза ИС\"",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=145",
+    "image_url": "https://parovoz.com/gallery/RU30/te3-4425.jpg",
+    "path": "images/ТЭ3/145.jpg",
+    "sha256": "3134a7bbbcb7069541b846418af5e8c09fe5b0a7296928283b7cab056ad78820"
+  },
+  {
+    "photo_id": 696471,
+    "series": "ТЭ3",
+    "vehicle": "ТЭ3-3817",
+    "author": "Лебедевский",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=696471",
+    "image_url": "https://parovoz.com/gallery/RU77/20220318_696471.jpg",
+    "path": "images/ТЭ3/696471.jpg",
+    "sha256": "ccea385a00ad121a62f383c62462013175f3ee4e8f6f450d7d68b1e9b47e290d"
+  },
+  {
+    "photo_id": 474489,
+    "series": "ТЭ3",
+    "vehicle": "ТЭ3-5664",
+    "author": "Егор Казаков",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=474489",
+    "image_url": "https://parovoz.com/gallery/RU74/20140615_474489.jpg",
+    "path": "images/ТЭ3/474489.jpg",
+    "sha256": "16e0f5951a79d7474bbcbdd6088c6b026f0b6e682d0b80f7fa347c2f8d6b9896"
+  },
+  {
+    "photo_id": 631884,
+    "series": "ТЭ3",
+    "vehicle": "ТЭ3-5580",
+    "author": "Егор Казаков",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=631884",
+    "image_url": "https://parovoz.com/gallery/RU74/20181205_631884.jpg",
+    "path": "images/ТЭ3/631884.jpg",
+    "sha256": "953269c06b2b1298711d4799d3f00ce9b9bf0de6338119738d348581c946a326"
+  },
+  {
+    "photo_id": 582577,
+    "series": "ТЭ3",
+    "vehicle": "ТЭ3-3324",
+    "author": "Егор Казаков",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=582577",
+    "image_url": "https://parovoz.com/gallery/RU74/20170129_582577.jpg",
+    "path": "images/ТЭ3/582577.jpg",
+    "sha256": "5e79940e9c7228b93d2df7754af7f8b715c1b2823fa8285f41de552ffb93f3ff"
+  },
+  {
+    "photo_id": 156,
+    "series": "ЧМЭ3",
+    "vehicle": "ЧМЭ3-2736",
+    "author": "Зимин В.",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=156",
+    "image_url": "https://parovoz.com/gallery/RU64/ChME3-2736.jpg",
+    "path": "images/ЧМЭ3/156.jpg",
+    "sha256": "f40694d547f90911b6ce121c4c45abaecfbf4ebf39b64737442d129d83c4e8ac"
+  },
+  {
+    "photo_id": 164834,
+    "series": "ЧМЭ3",
+    "vehicle": "ЧМЭ3-273",
+    "author": "Островский Кирилл",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=164834",
+    "image_url": "https://parovoz.com/gallery/RU77/20081021_164834.jpg",
+    "path": "images/ЧМЭ3/164834.jpg",
+    "sha256": "0b612d4c54e1a9d8408031a88d635ef256d4b0668d4cef96990d0748676a56b7"
+  },
+  {
+    "photo_id": 739700,
+    "series": "ЧМЭ3",
+    "vehicle": "ЧМЭ3-1498",
+    "author": "Дмитрий Зю.",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=739700",
+    "image_url": "https://parovoz.com/gallery/RU50/20261006_739700.jpg",
+    "path": "images/ЧМЭ3/739700.jpg",
+    "sha256": "23fd04957eaf0df934beb80f9856eeedfe90e3518d169f4e2a244220390cf70e"
+  },
+  {
+    "photo_id": 617283,
+    "series": "ЧМЭ3",
+    "vehicle": "ЧМЭ3-165",
+    "author": "Егор Казаков",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=617283",
+    "image_url": "https://parovoz.com/gallery/RU74/20180421_617283.jpg",
+    "path": "images/ЧМЭ3/617283.jpg",
+    "sha256": "629c804599b8a023cd366d9cc0c04736e511de5ac93f319a497a86b64b4aff3b"
+  },
+  {
+    "photo_id": 739501,
+    "series": "ЧМЭ3",
+    "vehicle": "ЧМЭ3-4341",
+    "author": "Дмитрий Зю.",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=739501",
+    "image_url": "https://parovoz.com/gallery/RU77/20260925_739501.jpg",
+    "path": "images/ЧМЭ3/739501.jpg",
+    "sha256": "7629dd2356f2da0535b192f9b60425e782061439070a2e0d02975dd2650f815f"
+  },
+  {
+    "photo_id": 638260,
+    "series": "ЧМЭ3",
+    "vehicle": "ЧМЭ3-477",
+    "author": "Егор Казаков",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=638260",
+    "image_url": "https://parovoz.com/gallery/RU74/20190314_638260.jpg",
+    "path": "images/ЧМЭ3/638260.jpg",
+    "sha256": "5412d9a971bd5bff947201dc6642dc0f8a29218b98e19fd5d3957b1c630ec4e2"
+  },
+  {
+    "photo_id": 740087,
+    "series": "ЧМЭ3",
+    "vehicle": "ЧМЭ3-2410",
+    "author": "кирилл",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=740087",
+    "image_url": "https://parovoz.com/gallery/RU68/20261028_740087.jpg",
+    "path": "images/ЧМЭ3/740087.jpg",
+    "sha256": "84de30d5750176fdd9d17c01c40a46e2977a5c4fc24a93036d30729b3d58ea17"
+  },
+  {
+    "photo_id": 767825,
+    "series": "ЧМЭ3",
+    "vehicle": "ЧМЭ3-3203",
+    "author": "Вадим",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=767825",
+    "image_url": "https://parovoz.com/gallery/RU50/20261103_767825.jpg",
+    "path": "images/ЧМЭ3/767825.jpg",
+    "sha256": "6eabf463592fc73c963978b58158d90744c45f9d65b57afeb060c4f1d38dbe08"
+  },
+  {
+    "photo_id": 690043,
+    "series": "ЧМЭ3",
+    "vehicle": "ЧМЭ3-152",
+    "author": "Воздух свободы",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=690043",
+    "image_url": "https://parovoz.com/gallery/RU35/20211007_690043.jpg",
+    "path": "images/ЧМЭ3/690043.jpg",
+    "sha256": "950de6ed8bc5565df9eeb326d760edcb297b643087830dbc03c82aa9c36eb35b"
+  },
+  {
+    "photo_id": 524159,
+    "series": "ЧМЭ3",
+    "vehicle": "ЧМЭ3-484",
+    "author": "Егор Казаков",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=524159",
+    "image_url": "https://parovoz.com/gallery/RU56/20150707_524159.jpg",
+    "path": "images/ЧМЭ3/524159.jpg",
+    "sha256": "158733cdd1b7314607be06e88b43055226301f1ead140bfa3f8f4d3656efdc4c"
+  },
+  {
+    "photo_id": 5272,
+    "series": "ЭР2",
+    "vehicle": "ЭР2-501",
+    "author": "583",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=5272",
+    "image_url": "https://parovoz.com/gallery/RU77/20040426_er2-501-kalanch.jpg",
+    "path": "images/ЭР2/5272.jpg",
+    "sha256": "9c1223c9a75de023ef19a09da226ce0760a4c483e49e2eb42cd52c6084d18ee4"
+  },
+  {
+    "photo_id": 447325,
+    "series": "ЭР2",
+    "vehicle": "ЭР2-616",
+    "author": "Егор Казаков",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=447325",
+    "image_url": "https://parovoz.com/gallery/RU74/20131210_447325.jpg",
+    "path": "images/ЭР2/447325.jpg",
+    "sha256": "5a2927f23daa2a814484ee2efbe1873da5c86f3ea841bb1d448a3cce95ddf6df"
+  },
+  {
+    "photo_id": 529482,
+    "series": "ЭР2",
+    "vehicle": "ЭР2-655",
+    "author": "Дмитрий",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=529482",
+    "image_url": "https://parovoz.com/gallery/RU39/20150817_529482.jpg",
+    "path": "images/ЭР2/529482.jpg",
+    "sha256": "8ff121529a38b1944d4b49c18edcd6af63dd084fe500e0cd2806270e7f976dc3"
+  },
+  {
+    "photo_id": 3604,
+    "series": "ЭР2",
+    "vehicle": "ЭР2-1279",
+    "author": "А. и С. Дудневы",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=3604",
+    "image_url": "https://parovoz.com/gallery/RU78/er2-1279.jpg",
+    "path": "images/ЭР2/3604.jpg",
+    "sha256": "624f497eb17ee1d53a7c6c1df8cf095306cbd128e49f0f4de0620d0c4287ac31"
+  },
+  {
+    "photo_id": 634910,
+    "series": "ЭР2",
+    "vehicle": "ЭР2-588",
+    "author": "Егор Казаков",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=634910",
+    "image_url": "https://parovoz.com/gallery/RU74/20190122_634910.jpg",
+    "path": "images/ЭР2/634910.jpg",
+    "sha256": "fc2eabc4ddbd73688d53ff8107fa270491fc573eafdcdf8e03c65a30ece54430"
+  },
+  {
+    "photo_id": 3638,
+    "series": "ЭР2",
+    "vehicle": "ЭР2-1047",
+    "author": "Ерофеев И.",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=3638",
+    "image_url": "https://parovoz.com/gallery/RU71/Er2-1047.jpg",
+    "path": "images/ЭР2/3638.jpg",
+    "sha256": "7cec89cfc0e3b6f4f614780ffdede303bf7ccd7ad3cd2a605f499c85ba438f49"
+  },
+  {
+    "photo_id": 3220,
+    "series": "ЭР2",
+    "vehicle": "ЭР2-1015",
+    "author": "Илья Антоновский",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=3220",
+    "image_url": "https://parovoz.com/gallery/RU57/er2-1015b.jpg",
+    "path": "images/ЭР2/3220.jpg",
+    "sha256": "ca26ca7c9685f814c1de282e28fa562d7710b3dc70a4d326535d9c462b98fe5e"
+  },
+  {
+    "photo_id": 660664,
+    "series": "ЭР2",
+    "vehicle": "ЭР2-492",
+    "author": "Антон П.",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=660664",
+    "image_url": "https://parovoz.com/gallery/UN/20200318_660664.jpg",
+    "path": "images/ЭР2/660664.jpg",
+    "sha256": "2021579267005c77f0ba1379918bd1918ae576a41f670b560e55164f2ab10f14"
+  },
+  {
+    "photo_id": 3561,
+    "series": "ЭР2",
+    "vehicle": "ЭР2-372",
+    "author": "Andyman",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=3561",
+    "image_url": "https://parovoz.com/gallery/RU59/Er2-375.jpg",
+    "path": "images/ЭР2/3561.jpg",
+    "sha256": "1e444749c07a2f3bb0586c5a7721f36edd7f498bad0574ea27ca9a3f4538f8a2"
+  },
+  {
+    "photo_id": 383501,
+    "series": "ЭР2",
+    "vehicle": "ЭР2-1022",
+    "author": "Фёдор Яшин",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=383501",
+    "image_url": "https://parovoz.com/gallery/RU50/20120821_383501.jpg",
+    "path": "images/ЭР2/383501.jpg",
+    "sha256": "317f287bef15c1ecc0a519a8a01b3e6e6f8d5b11995c6a09df74988b2a2a6a67"
+  },
+  {
+    "photo_id": 695097,
+    "series": "Л",
+    "vehicle": "Л-3108",
+    "author": "Селивановский Николай",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=695097",
+    "image_url": "https://parovoz.com/gallery/RU76/20220205_695097.jpg",
+    "path": "images/Л/695097.jpg",
+    "sha256": "7f1fee8b60656529f5f71e11916b08276a30e0f47acbdc79e48f6b6cd6cdefe0"
+  },
+  {
+    "photo_id": 694847,
+    "series": "Л",
+    "vehicle": "Л-3095",
+    "author": "Alexandr Zaleskiy",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=694847",
+    "image_url": "https://parovoz.com/gallery/RU52/20220130_694847.jpg",
+    "path": "images/Л/694847.jpg",
+    "sha256": "a2f9f6462c7f7a35a3cbd2a73b43b45f68d1789d07b393b599fdfc102ae78b1f"
+  },
+  {
+    "photo_id": 726137,
+    "series": "Л",
+    "vehicle": "Л-5275",
+    "author": "Воздух свободы",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=726137",
+    "image_url": "https://parovoz.com/gallery/RU44/20241227_726137.jpg",
+    "path": "images/Л/726137.jpg",
+    "sha256": "34b1abadf00609640c6ac25cddf38a105630c0f12f08fb8bd1d596c69d7cb736"
+  },
+  {
+    "photo_id": 692640,
+    "series": "Л",
+    "vehicle": "Л-1643",
+    "author": "Огнев О. В.",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=692640",
+    "image_url": "https://parovoz.com/gallery/RU59/20211204_692640.jpg",
+    "path": "images/Л/692640.jpg",
+    "sha256": "3c99a78a5f483514c9f2b05d066fab937889ed6a3ea2896b3bbb8f2088ed3c3a"
+  },
+  {
+    "photo_id": 3990,
+    "series": "Л",
+    "vehicle": "Л-1817",
+    "author": "10",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=3990",
+    "image_url": "https://parovoz.com/gallery/RU53/L-1817-Chudovo.jpg",
+    "path": "images/Л/3990.jpg",
+    "sha256": "afe33b0c0b1b004d78363b8e132ceaaab97b4976bfd8e4a895020a635a6a24ae"
+  },
+  {
+    "photo_id": 740053,
+    "series": "Л",
+    "vehicle": "Л-5282",
+    "author": "кирилл",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=740053",
+    "image_url": "https://parovoz.com/gallery/RU68/20261027_740053.jpg",
+    "path": "images/Л/740053.jpg",
+    "sha256": "433af3214c8c85adddce8894217a78d5d895ebede6ea298353c5f179332e3192"
+  },
+  {
+    "photo_id": 728280,
+    "series": "Л",
+    "vehicle": "Л-3091",
+    "author": "Воздух свободы",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=728280",
+    "image_url": "https://parovoz.com/gallery/RU44/20250405_728280.jpg",
+    "path": "images/Л/728280.jpg",
+    "sha256": "66dce252bcd50a4d88cddab30aabc93e4bc0e7e0fdb286eda4ddbef6446961e6"
+  },
+  {
+    "photo_id": 739980,
+    "series": "Л",
+    "vehicle": "Л-0815",
+    "author": "sanya",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=739980",
+    "image_url": "https://parovoz.com/gallery/RU63/20261024_739980.jpg",
+    "path": "images/Л/739980.jpg",
+    "sha256": "84c0e299c6b9f5604f6ec8835c4648b12fb3effa13f8a0755bf6ea16b8124ba0"
+  },
+  {
+    "photo_id": 726135,
+    "series": "Л",
+    "vehicle": "Л-2218",
+    "author": "Воздух свободы",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=726135",
+    "image_url": "https://parovoz.com/gallery/RU44/20241227_726135.jpg",
+    "path": "images/Л/726135.jpg",
+    "sha256": "d950f4898244241f78e79246fb33c7e22a7b745a88f42e84ecae98217ca0c2e0"
+  },
+  {
+    "photo_id": 739624,
+    "series": "Л",
+    "vehicle": "Л-4067",
+    "author": "Огнев О. В.",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=739624",
+    "image_url": "https://parovoz.com/gallery/RU02/20261002_739624.jpg",
+    "path": "images/Л/739624.jpg",
+    "sha256": "eed1361a14cfe7bcd3fb30c4e3fb556c1c986304e649e5d6377960a1650bc937"
+  },
+  {
+    "photo_id": 696351,
+    "series": "П36",
+    "vehicle": "П36-0147",
+    "author": "Альберт",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=696351",
+    "image_url": "https://parovoz.com/gallery/RU44/20220313_696351.jpg",
+    "path": "images/П36/696351.jpg",
+    "sha256": "93601eca739c56fe599b33e112cacdee12ae7b34b7920b8a504a7fb7b5670a8c"
+  },
+  {
+    "photo_id": 721205,
+    "series": "П36",
+    "vehicle": "П36-0081",
+    "author": "Воздух свободы",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=721205",
+    "image_url": "https://parovoz.com/gallery/UN/20240702_721205.jpg",
+    "path": "images/П36/721205.jpg",
+    "sha256": "13e9c130fab83482dcff63e40dfb88ccef27252b4ac88e4664fd7347bd4d58fa"
+  },
+  {
+    "photo_id": 5274,
+    "series": "П36",
+    "vehicle": "П36-0120",
+    "author": "583",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=5274",
+    "image_url": "https://parovoz.com/gallery/RU77/20040426_p36-0120-ilyicha.jpg",
+    "path": "images/П36/5274.jpg",
+    "sha256": "ad11eec4f857615fd8b86dd2b3c413d378017e5c35712f44a343647ddd7c58f0"
+  },
+  {
+    "photo_id": 693669,
+    "series": "П36",
+    "vehicle": "П36-0032",
+    "author": "Иван Васильев",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=693669",
+    "image_url": "https://parovoz.com/gallery/RU53/20220101_693669.jpg",
+    "path": "images/П36/693669.jpg",
+    "sha256": "e5eb7b3bfef3057be1274deb222066dfb7c41bccdea93c47a2e3f1c86be8324a"
+  },
+  {
+    "photo_id": 694712,
+    "series": "П36",
+    "vehicle": "П36-0027",
+    "author": "Островский Кирилл",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=694712",
+    "image_url": "https://parovoz.com/gallery/RU77/20220125_694712.jpg",
+    "path": "images/П36/694712.jpg",
+    "sha256": "567ea79aeb5ed3241fdc0f47e0792e36837318a79a44ce04d0e2af987b09be59"
+  },
+  {
+    "photo_id": 695477,
+    "series": "П36",
+    "vehicle": "П36-0071",
+    "author": "Alexandr Zaleskiy",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=695477",
+    "image_url": "https://parovoz.com/gallery/RU52/20220215_695477.jpg",
+    "path": "images/П36/695477.jpg",
+    "sha256": "2bb6b977b8600f54cfdb2b4aca3bd4773309417cf7d42bf86c00c561cb261c9a"
+  },
+  {
+    "photo_id": 694429,
+    "series": "П36",
+    "vehicle": "П36-0107",
+    "author": "Дмитрий Зю.",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=694429",
+    "image_url": "https://parovoz.com/gallery/RU77/20220118_694429.jpg",
+    "path": "images/П36/694429.jpg",
+    "sha256": "603ceebe1852484e61303efaa62cc89196accf98ef9dd868a975233c2afc902a"
+  },
+  {
+    "photo_id": 733599,
+    "series": "П36",
+    "vehicle": "П36-0031",
+    "author": "Зайнуллин Ринат",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=733599",
+    "image_url": "https://parovoz.com/gallery/RU72/20251205_733599.jpg",
+    "path": "images/П36/733599.jpg",
+    "sha256": "f565954d80a48151276d5e8eb92981829ea3f4fcf4c7eadac948c9c77f484625"
+  },
+  {
+    "photo_id": 693638,
+    "series": "П36",
+    "vehicle": "П36-0218",
+    "author": "STAR LINE",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=693638",
+    "image_url": "https://parovoz.com/gallery/RU23/20211231_693638.jpg",
+    "path": "images/П36/693638.jpg",
+    "sha256": "eef026d0f9631296b8a023fcf842bcfd5846250757f1d63057b3776f67e3fbc8"
+  },
+  {
+    "photo_id": 739450,
+    "series": "П36",
+    "vehicle": "П36-0110",
+    "author": "Воздух свободы",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=739450",
+    "image_url": "https://parovoz.com/gallery/RU10/20260923_739450.jpg",
+    "path": "images/П36/739450.jpg",
+    "sha256": "cd09f9426fbc72e6f63d97c80cd5e4a8aae5ebe663287aa5a9a84e4f1b5ea589"
+  },
+  {
+    "photo_id": 632036,
+    "series": "ВЛ10",
+    "vehicle": "ВЛ10-821",
+    "author": "Егор Казаков",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=632036",
+    "image_url": "https://parovoz.com/gallery/RU56/20181208_632036.jpg",
+    "path": "images/ВЛ10/632036.jpg",
+    "sha256": "793a06f7fbe08a088a1bff524feec1fbe576bb557ebed7cd2439d1d6b7e48d79"
+  },
+  {
+    "photo_id": 415684,
+    "series": "ВЛ10",
+    "vehicle": "ВЛ10-950",
+    "author": "Егор Казаков",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=415684",
+    "image_url": "https://parovoz.com/gallery/RU45/20130428_415684.jpg",
+    "path": "images/ВЛ10/415684.jpg",
+    "sha256": "e5a9ac7093de01558e82582f1e886bb0ef3a40e3e142d5ab0691098068918076"
+  },
+  {
+    "photo_id": 569327,
+    "series": "ВЛ10",
+    "vehicle": "ВЛ10-906",
+    "author": "Егор Казаков",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=569327",
+    "image_url": "https://parovoz.com/gallery/RU45/20160901_569327.jpg",
+    "path": "images/ВЛ10/569327.jpg",
+    "sha256": "ee0a1da3b30461a9217b2493a5604f0483c368de30fd85e4762fe56cf5ad4c1a"
+  },
+  {
+    "photo_id": 705181,
+    "series": "ВЛ10",
+    "vehicle": "ВЛ10-437",
+    "author": "Егор Казаков",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=705181",
+    "image_url": "https://parovoz.com/gallery/RU45/20221212_705181.jpg",
+    "path": "images/ВЛ10/705181.jpg",
+    "sha256": "2db56e84eed2fdc6ede24f725de9981c9873040c129a0d0a484e0c1bfd4f14de"
+  },
+  {
+    "photo_id": 674824,
+    "series": "ВЛ10",
+    "vehicle": "ВЛ10-1613",
+    "author": "Роман",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=674824",
+    "image_url": "https://parovoz.com/gallery/RU50/20201028_674824.jpg",
+    "path": "images/ВЛ10/674824.jpg",
+    "sha256": "2006e0c931008e4bc6122580be96978657c08a41a88c07c65d47a9ed59a5cf5e"
+  },
+  {
+    "photo_id": 627565,
+    "series": "ВЛ10",
+    "vehicle": "ВЛ10-946",
+    "author": "Егор Казаков",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=627565",
+    "image_url": "https://parovoz.com/gallery/RU74/20181002_627565.jpg",
+    "path": "images/ВЛ10/627565.jpg",
+    "sha256": "068b6bb95042d2b51c219a4872fcf906e5fe40d0ffd32792f5ea2128043dc55a"
+  },
+  {
+    "photo_id": 696492,
+    "series": "ВЛ10",
+    "vehicle": "ВЛ10-541",
+    "author": "Егор Казаков",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=696492",
+    "image_url": "https://parovoz.com/gallery/RU45/20220321_696492.jpg",
+    "path": "images/ВЛ10/696492.jpg",
+    "sha256": "c06da4dda7340fb28f72746d24cc9855ced4f25c298f2ed86ff1ce753759e409"
+  },
+  {
+    "photo_id": 446477,
+    "series": "ВЛ10",
+    "vehicle": "ВЛ10-115",
+    "author": "Егор Казаков",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=446477",
+    "image_url": "https://parovoz.com/gallery/RU74/20131205_446477.jpg",
+    "path": "images/ВЛ10/446477.jpg",
+    "sha256": "ef76c245c5056054486656c6a5fdf2ae316b93a2d20ee47643a6d99caf4f44b8"
+  },
+  {
+    "photo_id": 638592,
+    "series": "ВЛ10",
+    "vehicle": "ВЛ10-423",
+    "author": "Егор Казаков",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=638592",
+    "image_url": "https://parovoz.com/gallery/RU74/20190320_638592.jpg",
+    "path": "images/ВЛ10/638592.jpg",
+    "sha256": "07151f676845c13488702bf655f6e799de99c3dfc38fbd05ca00e95a8804dd9a"
+  },
+  {
+    "photo_id": 484894,
+    "series": "ВЛ10",
+    "vehicle": "ВЛ10-007",
+    "author": "Егор Казаков",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=484894",
+    "image_url": "https://parovoz.com/gallery/RU74/20140831_484894.jpg",
+    "path": "images/ВЛ10/484894.jpg",
+    "sha256": "6d20c87c7ca533f4bae82f861a1f33b0c040a85aa304df735902533c5dac6ff7"
+  },
+  {
+    "photo_id": 500932,
+    "series": "ВЛ22М",
+    "vehicle": "ВЛ22М-1966",
+    "author": "Егор Казаков",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=500932",
+    "image_url": "https://parovoz.com/gallery/RU74/20150103_500932.jpg",
+    "path": "images/ВЛ22М/500932.jpg",
+    "sha256": "aedffc046101316c814b94ceadd49e526705f71f30389ce40f0f5cb86840c1bd"
+  },
+  {
+    "photo_id": 737654,
+    "series": "ВЛ22М",
+    "vehicle": "ВЛ22М-1790",
+    "author": "Воздух свободы",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=737654",
+    "image_url": "https://parovoz.com/gallery/RU74/20260624_737654.jpg",
+    "path": "images/ВЛ22М/737654.jpg",
+    "sha256": "8cab3072c2b8ff44d73cd94bf9c485b62de2d0164e93500df1d80005c887743d"
+  },
+  {
+    "photo_id": 155960,
+    "series": "ВЛ22М",
+    "vehicle": "ВЛ22М-1909",
+    "author": "Алексей Задонский",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=155960",
+    "image_url": "https://parovoz.com/gallery/RU77/20080830_155960.jpg",
+    "path": "images/ВЛ22М/155960.jpg",
+    "sha256": "203a7f43dfe997dd05c888d0603887f2872535f798f94618f3b202bd984bb4d0"
+  },
+  {
+    "photo_id": 668665,
+    "series": "ВЛ22М",
+    "vehicle": "ВЛ22М-1867",
+    "author": "Егор Казаков",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=668665",
+    "image_url": "https://parovoz.com/gallery/RU74/20200715_668665.jpg",
+    "path": "images/ВЛ22М/668665.jpg",
+    "sha256": "ed6fbf122fa83b21755fd87ba0321c0e60beafc0ccbf4fb910b21e7bddb994ce"
+  },
+  {
+    "photo_id": 603009,
+    "series": "ВЛ22М",
+    "vehicle": "ВЛ22М-1650",
+    "author": "Егор Казаков",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=603009",
+    "image_url": "https://parovoz.com/gallery/RU45/20171005_603009.jpg",
+    "path": "images/ВЛ22М/603009.jpg",
+    "sha256": "30ab4cb79e5f9b6ac81cf0bfdcb7de5cf12a7c7e4854782baf6c4b852b2a8bb7"
+  },
+  {
+    "photo_id": 607079,
+    "series": "ВЛ22М",
+    "vehicle": "ВЛ22М-320",
+    "author": "Егор Казаков",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=607079",
+    "image_url": "https://parovoz.com/gallery/RU74/20171127_607079.jpg",
+    "path": "images/ВЛ22М/607079.jpg",
+    "sha256": "4adf0d79352cb923ef9c11d9ed2c0055f05a287e89ac60f781cb6cf8c1f10bc4"
+  },
+  {
+    "photo_id": 70820,
+    "series": "ВЛ22М",
+    "vehicle": "ВЛ22М-1049",
+    "author": "Артамонов Денис",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=70820",
+    "image_url": "https://parovoz.com/gallery/RU61/20070324_70820.jpg",
+    "path": "images/ВЛ22М/70820.jpg",
+    "sha256": "e25b084580d7c1229f077299ad43c11727e2660dba42804bae028ad711d6f01c"
+  },
+  {
+    "photo_id": 732815,
+    "series": "ВЛ22М",
+    "vehicle": "ВЛ22М-1892",
+    "author": "kislyi196",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=732815",
+    "image_url": "https://parovoz.com/gallery/RU66/20251014_732815.jpg",
+    "path": "images/ВЛ22М/732815.jpg",
+    "sha256": "a4fa1d64bb62d69bdfbdd50b96653776deca062a2250916199f2bf245cce9369"
+  },
+  {
+    "photo_id": 570477,
+    "series": "ВЛ22М",
+    "vehicle": "ВЛ22М-1958",
+    "author": "Егор Казаков",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=570477",
+    "image_url": "https://parovoz.com/gallery/RU74/20160913_570477.jpg",
+    "path": "images/ВЛ22М/570477.jpg",
+    "sha256": "bcaf1f261e0559c4115b76ac5214b5269570f8d0a3b6c7ed88cb523acd3b579a"
+  },
+  {
+    "photo_id": 702357,
+    "series": "ВЛ22М",
+    "vehicle": "ВЛ22М-576",
+    "author": "Егор Казаков",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=702357",
+    "image_url": "https://parovoz.com/gallery/RU74/20220918_702357.jpg",
+    "path": "images/ВЛ22М/702357.jpg",
+    "sha256": "06d5561fcdd39c693b5d5cd69286f66fc9eb1a36c84211d7fc24055e07b5b611"
+  },
+  {
+    "photo_id": 312479,
+    "series": "ВЛ60К",
+    "vehicle": "ВЛ60К-062",
+    "author": "ДК-61-09",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=312479",
+    "image_url": "https://parovoz.com/gallery/RU64/20110413_312479.jpg",
+    "path": "images/ВЛ60К/312479.jpg",
+    "sha256": "06a984f5e716e412f49d4bda9b4a71a78c9010988efe9281c4e002c091dddc88"
+  },
+  {
+    "photo_id": 160300,
+    "series": "ВЛ60К",
+    "vehicle": "ВЛ60К-1046",
+    "author": "Кречетов Дмитрий",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=160300",
+    "image_url": "https://parovoz.com/gallery/RU24/20080925_160300.jpg",
+    "path": "images/ВЛ60К/160300.jpg",
+    "sha256": "c29fb50ceb38598322e6284848c9987dd28b266123aec547a1755cddc9ebb83c"
+  },
+  {
+    "photo_id": 540018,
+    "series": "ВЛ60К",
+    "vehicle": "ВЛ60К-2530",
+    "author": "Егор Казаков",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=540018",
+    "image_url": "https://parovoz.com/gallery/RU56/20151111_540018.jpg",
+    "path": "images/ВЛ60К/540018.jpg",
+    "sha256": "6a84bfd56b5e6fcab65b924786417ebfc56b753181e3cdafe027b5b9c0226f49"
+  },
+  {
+    "photo_id": 652573,
+    "series": "ВЛ60К",
+    "vehicle": "ВЛ60К-310",
+    "author": "Егор Казаков",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=652573",
+    "image_url": "https://parovoz.com/gallery/RU56/20191030_652573.jpg",
+    "path": "images/ВЛ60К/652573.jpg",
+    "sha256": "cb050ac35511f71625c3724b07ddcf9dd1099ecdee215d1ccfc49bf2b83af8f2"
+  },
+  {
+    "photo_id": 616844,
+    "series": "ВЛ60К",
+    "vehicle": "ВЛ60К-141",
+    "author": "Егор Казаков",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=616844",
+    "image_url": "https://parovoz.com/gallery/RU56/20180414_616844.jpg",
+    "path": "images/ВЛ60К/616844.jpg",
+    "sha256": "a5ab729ab18440841081c58f055070198447c3da696ea71b46eaf33a81b6af84"
+  },
+  {
+    "photo_id": 347156,
+    "series": "ВЛ60К",
+    "vehicle": "ВЛ60К-2365",
+    "author": "ДК-61-09",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=347156",
+    "image_url": "https://parovoz.com/gallery/RU64/20111125_347156.jpg",
+    "path": "images/ВЛ60К/347156.jpg",
+    "sha256": "1238d40b9ab5d76d4c04ea468999615dfecbe0217dff0620d4859cf5414f95f2"
+  },
+  {
+    "photo_id": 52630,
+    "series": "ВЛ60К",
+    "vehicle": "ВЛ60К-2125",
+    "author": "Pakarkin",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=52630",
+    "image_url": "https://parovoz.com/gallery/RU64/20061028_52630.jpg",
+    "path": "images/ВЛ60К/52630.jpg",
+    "sha256": "a34bc10b70e546c60dd95ac48c0738b7e8e06b737cdb78cb409f2ccf95e3601a"
+  },
+  {
+    "photo_id": 198975,
+    "series": "ВЛ60К",
+    "vehicle": "ВЛ60К-447",
+    "author": "D-S",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=198975",
+    "image_url": "https://parovoz.com/gallery/RU18/20090520_198975.jpg",
+    "path": "images/ВЛ60К/198975.jpg",
+    "sha256": "d48d7e22c3c2f2af2d8ad492f8dbd09aefa1020dbdc1c761f6e47c92d03a6cd9"
+  },
+  {
+    "photo_id": 738000,
+    "series": "ВЛ60К",
+    "vehicle": "ВЛ60К-065",
+    "author": "Воздух свободы",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=738000",
+    "image_url": "https://parovoz.com/gallery/RU78/20260710_738000.jpg",
+    "path": "images/ВЛ60К/738000.jpg",
+    "sha256": "81fbcd0b51ea9b015776411b389fe60039cb96a626332de0b6e65952bc6df9b5"
+  },
+  {
+    "photo_id": 160306,
+    "series": "ВЛ60К",
+    "vehicle": "ВЛ60К-233",
+    "author": "Кречетов Дмитрий",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=160306",
+    "image_url": "https://parovoz.com/gallery/RU24/20080925_160306.jpg",
+    "path": "images/ВЛ60К/160306.jpg",
+    "sha256": "f91a733df028c8a9a92d3ebbc9a09359586be1d5ad355419984d1c18d8e7ec32"
+  },
+  {
+    "photo_id": 550833,
+    "series": "ЧС2",
+    "vehicle": "ЧС2-078",
+    "author": "Антон П.",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=550833",
+    "image_url": "https://parovoz.com/gallery/RU77/20160303_550833.jpg",
+    "path": "images/ЧС2/550833.jpg",
+    "sha256": "5892769d0500b7d2671ff9dfdd9286d85f8ccee0e7d69bd1b60ce424d5a1b91e"
+  },
+  {
+    "photo_id": 242278,
+    "series": "ЧС2",
+    "vehicle": "ЧС2-558",
+    "author": "Просто проходил",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=242278",
+    "image_url": "https://parovoz.com/gallery/RU02/20100129_242278.jpg",
+    "path": "images/ЧС2/242278.jpg",
+    "sha256": "984e4cd588df1eefc98a7b073c0e9842ba494523305b7e0cc347d1756275f079"
+  },
+  {
+    "photo_id": 183003,
+    "series": "ЧС2",
+    "vehicle": "ЧС2-884",
+    "author": "Роман",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=183003",
+    "image_url": "https://parovoz.com/gallery/RU50/20090217_183003.jpg",
+    "path": "images/ЧС2/183003.jpg",
+    "sha256": "1784eef800813c2a955195956b908b18f1a5bec085f177401bcedb128ab24761"
+  },
+  {
+    "photo_id": 269,
+    "series": "ЧС2",
+    "vehicle": "ЧС2-872",
+    "author": "81",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=269",
+    "image_url": "https://parovoz.com/gallery/RU77/20030131_ChS2-872.jpg",
+    "path": "images/ЧС2/269.jpg",
+    "sha256": "c84c32e999ea965b098c8e5cc6bb48eaa7f6f958d5cb00a4af3134b242987b7b"
+  },
+  {
+    "photo_id": 2495,
+    "series": "ЧС2",
+    "vehicle": "ЧС2-880",
+    "author": "257",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=2495",
+    "image_url": "https://parovoz.com/gallery/RU/ChS2-880.jpg",
+    "path": "images/ЧС2/2495.jpg",
+    "sha256": "d0b9339459cb1b9b90ed8a8d6e096546933de185bd9c5d99c8b11e91b1c3c751"
+  },
+  {
+    "photo_id": 257507,
+    "series": "ЧС2",
+    "vehicle": "ЧС2-602",
+    "author": "Pakarkin",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=257507",
+    "image_url": "https://parovoz.com/gallery/RU58/20100425_257507.jpg",
+    "path": "images/ЧС2/257507.jpg",
+    "sha256": "faf4e55ee0c0bdb17e5d432b38199a2679bf20abb6d2e972f1151ad0da88a164"
+  },
+  {
+    "photo_id": 155963,
+    "series": "ЧС2",
+    "vehicle": "ЧС2-762",
+    "author": "Алексей Задонский",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=155963",
+    "image_url": "https://parovoz.com/gallery/RU77/20080830_155963.jpg",
+    "path": "images/ЧС2/155963.jpg",
+    "sha256": "2214565579b36339e7a3d9ea280385c4d2cb2d94c76d75d08cf2b1330afa656e"
+  },
+  {
+    "photo_id": 514718,
+    "series": "ЧС2",
+    "vehicle": "ЧС2-640",
+    "author": "D.M.",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=514718",
+    "image_url": "https://parovoz.com/gallery/RU50/20150422_514718.jpg",
+    "path": "images/ЧС2/514718.jpg",
+    "sha256": "3f9156635d54d572708439664c0eac7e1d70c265ea973db51ea1a9d1a0a71750"
+  },
+  {
+    "photo_id": 2496,
+    "series": "ЧС2",
+    "vehicle": "ЧС2-889",
+    "author": "Смирнов В.",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=2496",
+    "image_url": "https://parovoz.com/gallery/RU50/ChS2-889.jpg",
+    "path": "images/ЧС2/2496.jpg",
+    "sha256": "3f581e7272a1270da2bf0a4c2d9d8d4338f1f3ad2757aae0348647692cf52f11"
+  },
+  {
+    "photo_id": 264236,
+    "series": "ЧС2",
+    "vehicle": "ЧС2-916",
+    "author": "Pakarkin",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=264236",
+    "image_url": "https://parovoz.com/gallery/RU77/20100606_264236.jpg",
+    "path": "images/ЧС2/264236.jpg",
+    "sha256": "db91520e2f7d8c41cda35fa5257e53013b5e07fbe59e82b70bb5fe1ff1eb5abd"
+  },
+  {
+    "photo_id": 620620,
+    "series": "ЧС7",
+    "vehicle": "ЧС7-008",
+    "author": "Егор Казаков",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=620620",
+    "image_url": "https://parovoz.com/gallery/RU74/20180608_620620.jpg",
+    "path": "images/ЧС7/620620.jpg",
+    "sha256": "9407629fa9c9a154b8a2ecf769da044d9ed281b7767f5112e58cc64f56942695"
+  },
+  {
+    "photo_id": 429018,
+    "series": "ЧС7",
+    "vehicle": "ЧС7-262",
+    "author": "Егор Казаков",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=429018",
+    "image_url": "https://parovoz.com/gallery/RU74/20130820_429018.jpg",
+    "path": "images/ЧС7/429018.jpg",
+    "sha256": "63301df15380f0f4d09e1fb8c1dbaa6f0075da473eb354b345e2b40b5087c413"
+  },
+  {
+    "photo_id": 420075,
+    "series": "ЧС7",
+    "vehicle": "ЧС7-273",
+    "author": "Егор Казаков",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=420075",
+    "image_url": "https://parovoz.com/gallery/RU74/20130528_420075.jpg",
+    "path": "images/ЧС7/420075.jpg",
+    "sha256": "df4dd4bd40051f6adef38f0289e011c36074ebcd174cadcff1c7fbf7baf4ff57"
+  },
+  {
+    "photo_id": 638859,
+    "series": "ЧС7",
+    "vehicle": "ЧС7-121",
+    "author": "Роман",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=638859",
+    "image_url": "https://parovoz.com/gallery/RU77/20190324_638859.jpg",
+    "path": "images/ЧС7/638859.jpg",
+    "sha256": "5592ca266d36132abd04ed7add4078c63f2caa82ed881cfa3b818d148dfde599"
+  },
+  {
+    "photo_id": 2502,
+    "series": "ЧС7",
+    "vehicle": "ЧС7-084",
+    "author": "Архив \"Паровоза ИС\"",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=2502",
+    "image_url": "https://parovoz.com/gallery/RU/chs7-084a.jpg",
+    "path": "images/ЧС7/2502.jpg",
+    "sha256": "496553f6c54f53ba8ff2a3d1afd01d3ae1d983215f253a15a2cfd8c167bf3e41"
+  },
+  {
+    "photo_id": 2274,
+    "series": "ЧС7",
+    "vehicle": "ЧС7-197",
+    "author": "371",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=2274",
+    "image_url": "https://parovoz.com/gallery/RU66/chs7.jpg",
+    "path": "images/ЧС7/2274.jpg",
+    "sha256": "3b321ba91739432d40f0fe1f3eda0410292516fa4f79fad0cd5f78e572311597"
+  },
+  {
+    "photo_id": 2276,
+    "series": "ЧС7",
+    "vehicle": "ЧС7-210",
+    "author": "371",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=2276",
+    "image_url": "https://parovoz.com/gallery/RU66/chs7_210.jpg",
+    "path": "images/ЧС7/2276.jpg",
+    "sha256": "a01139416f30d7f20345150fcda61f501ef4cdeaf4cd051a4f4ee9b86005b4b7"
+  },
+  {
+    "photo_id": 18977,
+    "series": "ЧС7",
+    "vehicle": "ЧС7-225",
+    "author": "Яковлев И.",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=18977",
+    "image_url": "https://parovoz.com/gallery/RU50/20050730_18977.jpg",
+    "path": "images/ЧС7/18977.jpg",
+    "sha256": "4d089157b8d524056723be14f3240769fccdf5110a81bbb46b550aa3f441243b"
+  },
+  {
+    "photo_id": 2511,
+    "series": "ЧС7",
+    "vehicle": "ЧС7-269",
+    "author": "Михайлов Виктор",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=2511",
+    "image_url": "https://parovoz.com/gallery/RU74/ChS7-269.jpg",
+    "path": "images/ЧС7/2511.jpg",
+    "sha256": "7084bb5d1e94b215a0ad51bf89c40ea88f56eb091a048519d201e07b02d6d00f"
+  },
+  {
+    "photo_id": 293445,
+    "series": "ЧС7",
+    "vehicle": "ЧС7-163",
+    "author": "Pakarkin",
+    "source_url": "https://parovoz.com/newgallery/pg_view.php?ID=293445",
+    "image_url": "https://parovoz.com/gallery/RU77/20101207_293445.jpg",
+    "path": "images/ЧС7/293445.jpg",
+    "sha256": "9e9c41dca7c32c0c54f3a37abd8f14480c63ad8cfae6da2d70032ede83593bc6"
+  }
+]

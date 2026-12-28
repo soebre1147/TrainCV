@@ -1,0 +1,50 @@
+{
+  "utc": "2026-12-28T20:16:24.730688+00:00",
+  "winning": {
+    "rule": {
+      "dinoweight": 0,
+      "hierarchy": 0,
+      "tile": 0,
+      "bonus": 8,
+      "disagree_only": false,
+      "min_score": 0.6,
+      "cutoff": 0.6
+    },
+    "n": 711,
+    "correct": 699,
+    "top3": 705,
+    "f1": 0.9789640043069388,
+    "nll": 0.11645779926024677
+  },
+  "assets": {
+    "cab.onnx": "1de25762fd577dfa11ff681a56e526b340d4a35c0b18d5790bfa40fd73a8cad1",
+    "ch_PP-OCRv4_det_mobile.onnx": "d2a7720d45a54257208b1e13e36a8479894cb74155a5efe29462512d42f49da9",
+    "chosen.json": "92e71807779502c78bfb60286b121c3e0ed5f73d7fba37ca868f34459fda9c0e",
+    "cyrillic_PP-OCRv3_rec_mobile.onnx": "1efb65bdc460af1c0e8733d005b20952b17ca5aac10ddb56c968333791c5eaa3",
+    "cyrillic_PP-OCRv5_rec_mobile.onnx": "90f761b4bfcce0c8c561c0cb5c887b0971d3ec01c32164bdf7374a35b0982711",
+    "dino.onnx": "8823e139e2ed98f91dbf062aea438ea1a43f41e1e4911e491b716f5b5331d531",
+    "dino_heads.npz": "0ac01406fa4e5a0c68bf99f49efa8a963343511bca272a653e151c8261b77233",
+    "experts.onnx": "34d6958095bc59e2484f2be825ffe436c76c7949c7dbd06276651c0408d2b307",
+    "heads.npz": "1302eb53ddfb16a985cb6b641aaa7ed6203b3ea8fc9bee2254871ac2a0c47914",
+    "labels.json": "68b05a54862931444677ba955a9f234272b736f7e34a86e1230786228851d494",
+    "landscape.onnx": "5531c12c3ecead2ce64304904e9d27511a49b4bc41f605a96b152f5e911027df",
+    "rule.json": "a4aaca6ff0da788a97bee879126e2d021a98bf8123e6d6f2e4cd878aa2a1aae5"
+  },
+  "split": {
+    "fresh": "6b7ede6da5138ccc183934a28362cb5661e56602d56a5962cab2e8017fcf4bd3",
+    "unknown": "7df233b507dcf7a527bb2fcaf266f97a20cc433b6cb821c4658ae1a0633204a4",
+    "coco": "498c41ddd55941ccbecea518898abb791be7bd9783144acb72a74e374c934dfb"
+  },
+  "code": {
+    "cab.py": "0acf080461801da5363e3a3ea6f56356f087aed830f6e74d38078265f5c830e3",
+    "display_focus.py": "305812440e9c5bf34b24a881c37c8baa9e91f2794cd3b10bea996e256bbc58e5",
+    "focus_engine.py": "06f0f863277a04a4602084c9dc032b50c4cc6dc1998fb0688f786478bcd77403",
+    "fusion.py": "54af91b0066d3f6b3f8a53fedd6afd39272f88e63f5a65d5b15c79a631e2fb77",
+    "inference.py": "6db22f91b377b3af5e17c4fa09296692df6713bad205a22619cbb6628cc6b617",
+    "pipeline.py": "57e98bd9179dec47680c18bd8095d76685d32f0dd83ee8f1acd587bd69cf51a7",
+    "segment.py": "338eb37d412cbf60201edd8da683ec4369c7ded334ba98c0d0bf42c103706084",
+    "text_reader.py": "cb4bed0ff3f35b72aa0a68cf3b37435d273f802463eb914051bd69edc530ba72",
+    "transformer.py": "c93e6d2eaaeaf5085c8abb89a2ffacd5ec72d8b67c8f434337d9bf5675241fa5"
+  },
+  "criterion": "maximize validation top1, then macro F1, then minimize NLL. Use all photos for top1."
+}

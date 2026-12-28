@@ -1,0 +1,42 @@
+{
+  "utc": "2026-12-27T19:29:46.949582+00:00",
+  "protocol": "63e0b243fbedbff24ff905bec862674f5907dc8d8e2589fe854a969da6aae9e2",
+  "manifest": "ab6a41de292762ab4b47bf3edcbebec3f079217572fa8117739ccfd3e83196a3",
+  "exclusions": "d019ccd83bb803497a1dd32120af1dcfc1c477e6508efc6af29aa9a77d9c1118",
+  "prior": 7000,
+  "known_units": 3800,
+  "n": 500,
+  "distinct_units": 500,
+  "providers": {
+    "Wikimedia Commons": 9,
+    "Parovoz": 491
+  },
+  "series": 23,
+  "groups": {
+    "РА2": 1,
+    "РА3": 1,
+    "ЭГ2ТВ": 2,
+    "ЭД2Т / ЭД9Т": 2,
+    "2ЭС10": 5,
+    "2ТЭ25КМ": 47,
+    "2ЭС4К": 5,
+    "2ЭС6": 46,
+    "Ермак (2ЭС5К / 3ЭС5К)": 47,
+    "Ласточка (ЭС1 / ЭС1П / ЭС2Г)": 45,
+    "ТЭМ18ДМ": 47,
+    "ТЭП70БС": 19,
+    "ЭД4М / ЭД4МК / ЭД9М / ЭД9Э": 45,
+    "ЭП1": 46,
+    "ЭП1М": 46,
+    "ЭП2Д / ЭП3Д": 45,
+    "ЭП2К": 46,
+    "ЭТ2 / ЭТ2М": 5
+  },
+  "phash_to_base": 10,
+  "phash_within": 10,
+  "reviewed_parovoz": 498,
+  "reviewed_commons": 9,
+  "unavailable": [
+    216964
+  ]
+}

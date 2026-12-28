@@ -1,0 +1,10 @@
+{
+  "body_weight": 0.5,
+  "ref_mix": 0.2,
+  "criterion": "validation top-1 then macro F1",
+  "models": {
+    "cab.onnx": "1de25762fd577dfa11ff681a56e526b340d4a35c0b18d5790bfa40fd73a8cad1",
+    "experts.onnx": "34d6958095bc59e2484f2be825ffe436c76c7949c7dbd06276651c0408d2b307",
+    "landscape.onnx": "5531c12c3ecead2ce64304904e9d27511a49b4bc41f605a96b152f5e911027df"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "train": 236,
+  "validation": 48,
+  "absolute_xy_mean": [
+    0.022800927981734276,
+    0.00833333469927311
+  ],
+  "within_15pct_both_axes": 48
+}

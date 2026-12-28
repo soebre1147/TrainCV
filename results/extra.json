@@ -1,0 +1,45 @@
+{
+  "n": 500,
+  "correct": 471,
+  "top3": 485,
+  "f1": 0.9201235006092016,
+  "nll": 0.26713026686450775,
+  "baseline": {
+    "n": 500,
+    "correct": 467,
+    "top3": 485,
+    "f1": 0.9016647557953122,
+    "nll": 0.3177844617436375
+  },
+  "agreement_focus": {
+    "n": 422,
+    "correct": 418
+  },
+  "fixed": 7,
+  "lost": 3,
+  "small": {
+    "n": 44,
+    "correct": 22
+  },
+  "decisions": {
+    "accept": {
+      "n": 447,
+      "correct": 442
+    },
+    "review": {
+      "n": 20,
+      "correct": 14
+    },
+    "unknown": {
+      "n": 25,
+      "correct": 15
+    },
+    "no_detection": {
+      "n": 8,
+      "correct": 0
+    }
+  },
+  "tiles": 37,
+  "ocr": 261,
+  "median_ms": 214.125
+}
