@@ -4,6 +4,9 @@ __pycache__/
 /build/
 /release/
 /.venv/
+/.venv-train/
+/TrainCV_features.npz
+/TrainCV.exe
 *.aux
 *.out
 *.blg
